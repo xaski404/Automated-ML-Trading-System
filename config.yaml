@@ -1,0 +1,65 @@
+data:
+  ticker: "BTC-USD"
+  start_date: "2020-01-01"
+  end_date: "2025-12-31"
+  train_ratio: 0.7
+  val_ratio: 0.15
+  sequence_length: 60
+
+features:
+  indicators:
+    # Original
+    - "rsi"
+    - "macd"
+    - "macd_signal"
+    - "macd_hist"
+    - "sma_20"
+    - "ema_12"
+    # NEW — volatility & volume
+    - "atr"
+    - "obv"
+    - "bbands_upper"
+    - "bbands_lower"
+    - "bbands_pct"
+    # NEW — multi-timeframe momentum
+    - "return_1d"
+    - "return_5d"
+    - "return_20d"
+    # NEW — volume dynamics
+    - "volume_sma_ratio"
+    # NEW — temporal
+    - "day_of_week"
+  target: "log_return"          # "log_return" | "direction"
+  normalization: "standard"     # "standard" | "minmax"
+
+model:
+  architecture: "lstm"          # "lstm" | "transformer"
+  lstm:
+    hidden_size: 256
+    num_layers: 3
+    dropout: 0.2
+  transformer:
+    d_model: 64
+    nhead: 4
+    num_encoder_layers: 2
+    dim_feedforward: 256
+    dropout: 0.1
+
+training:
+  epochs: 100
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  early_stopping_patience: 10
+  seed: 123
+
+backtesting:
+  initial_capital: 10000.0
+  transaction_cost_pct: 0.001
+  threshold: 0.003              # LONG when model predicts >0.3%
+  enable_short: true
+  short_threshold: -0.02         # SHORT only when model predicts < -2% (very conservative)
+
+logging:
+  level: "INFO"
+  log_dir: "logs"

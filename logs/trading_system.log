@@ -1,0 +1,295 @@
+2026-05-12 15:01:03 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 15:01:03 | __main__                       | INFO     | ============================================================
+2026-05-12 15:01:03 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 15:01:03 | __main__                       | INFO     | ============================================================
+2026-05-12 15:01:03 | src.models.trainer             | INFO     | Random seed set to 42
+2026-05-12 15:01:03 | src.data.fetcher               | INFO     | Downloading BTC-USD data from 2020-01-01 to 2025-12-31
+2026-05-12 15:01:04 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 15:01:04 | src.data.fetcher               | INFO     | Cached data to data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Computed indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12']
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Dropped 19 NaN rows (0.9%)
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Split — train: 1520 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 15:01:04 | src.data.processor             | INFO     | Processing complete — train=1520, val=326, test=326, features=7
+2026-05-12 15:01:04 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 15:01:04 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 15:01:04 | src.models.lstm                | INFO     | LSTMModel initialised — layers=2, hidden=128, params=202,625, mode=regression
+2026-05-12 15:01:04 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 15:01:07 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 15:01:07 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 15:01:09 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 2.229015, val_loss: 0.472832
+2026-05-12 15:01:10 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.512955, val_loss: 0.051723
+2026-05-12 15:01:12 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.139285, val_loss: 0.056067
+2026-05-12 15:01:14 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.040200, val_loss: 0.006312
+2026-05-12 15:01:15 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.013812, val_loss: 0.003775
+2026-05-12 15:01:17 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.010659, val_loss: 0.002236
+2026-05-12 15:01:19 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.015669, val_loss: 0.001594
+2026-05-12 15:01:20 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.005491, val_loss: 0.003929
+2026-05-12 15:01:22 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.011147, val_loss: 0.012682
+2026-05-12 15:01:24 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.002681, val_loss: 0.000690
+2026-05-12 15:01:26 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.001913, val_loss: 0.002191
+2026-05-12 15:01:27 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.001501, val_loss: 0.002624
+2026-05-12 15:01:29 | src.models.trainer             | INFO     | Epoch  13/100 — train_loss: 0.001840, val_loss: 0.005132
+2026-05-12 15:01:31 | src.models.trainer             | INFO     | Epoch  14/100 — train_loss: 0.002250, val_loss: 0.008960
+2026-05-12 15:01:32 | src.models.trainer             | INFO     | Epoch  15/100 — train_loss: 0.006751, val_loss: 0.006541
+2026-05-12 15:01:34 | src.models.trainer             | INFO     | Epoch  16/100 — train_loss: 0.004498, val_loss: 0.000996
+2026-05-12 15:01:36 | src.models.trainer             | INFO     | Epoch  17/100 — train_loss: 0.001773, val_loss: 0.000941
+2026-05-12 15:01:37 | src.models.trainer             | INFO     | Epoch  18/100 — train_loss: 0.001383, val_loss: 0.000641
+2026-05-12 15:01:40 | src.models.trainer             | INFO     | Epoch  19/100 — train_loss: 0.001398, val_loss: 0.000630
+2026-05-12 15:01:42 | src.models.trainer             | INFO     | Epoch  20/100 — train_loss: 0.001325, val_loss: 0.000640
+2026-05-12 15:01:45 | src.models.trainer             | INFO     | Epoch  21/100 — train_loss: 0.001308, val_loss: 0.000656
+2026-05-12 15:01:47 | src.models.trainer             | INFO     | Epoch  22/100 — train_loss: 0.001280, val_loss: 0.000644
+2026-05-12 15:01:49 | src.models.trainer             | INFO     | Epoch  23/100 — train_loss: 0.001217, val_loss: 0.000643
+2026-05-12 15:01:51 | src.models.trainer             | INFO     | Epoch  24/100 — train_loss: 0.001214, val_loss: 0.000720
+2026-05-12 15:01:53 | src.models.trainer             | INFO     | Epoch  25/100 — train_loss: 0.001202, val_loss: 0.000853
+2026-05-12 15:01:55 | src.models.trainer             | INFO     | Epoch  26/100 — train_loss: 0.001160, val_loss: 0.001046
+2026-05-12 15:01:56 | src.models.trainer             | INFO     | Epoch  27/100 — train_loss: 0.001220, val_loss: 0.001478
+2026-05-12 15:01:59 | src.models.trainer             | INFO     | Epoch  28/100 — train_loss: 0.001234, val_loss: 0.001874
+2026-05-12 15:02:01 | src.models.trainer             | INFO     | Epoch  29/100 — train_loss: 0.001358, val_loss: 0.003171
+2026-05-12 15:02:01 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 15:02:01 | src.models.trainer             | INFO     | Stopping at epoch 29
+2026-05-12 15:02:01 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=19, val_loss=0.000630
+2026-05-12 15:02:01 | __main__                       | INFO     | Training complete — final train_loss=0.001358, final val_loss=0.003171
+2026-05-12 15:02:01 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.005369, 0.009302]
+2026-05-12 15:02:01 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 15:02:01 | src.evaluation.backtester      | INFO     | Backtest complete — return=2.51%, trades=16, sharpe=0.2599
+2026-05-12 15:02:01 | __main__                       | INFO     | Pipeline complete
+2026-05-12 15:10:21 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 15:10:21 | __main__                       | INFO     | ============================================================
+2026-05-12 15:10:21 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 15:10:21 | __main__                       | INFO     | ============================================================
+2026-05-12 15:10:21 | src.models.trainer             | INFO     | Random seed set to 42
+2026-05-12 15:10:21 | src.data.fetcher               | INFO     | Loading cached data from data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 15:10:21 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Computed indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12']
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Dropped 19 NaN rows (0.9%)
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Split — train: 1520 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 15:10:21 | src.data.processor             | INFO     | Processing complete — train=1520, val=326, test=326, features=7
+2026-05-12 15:10:21 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 15:10:21 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 15:10:21 | src.models.lstm                | INFO     | LSTMModel initialised — layers=2, hidden=128, params=202,625, mode=regression
+2026-05-12 15:10:21 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 15:10:22 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 15:10:22 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 15:10:24 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 2.229015, val_loss: 0.472832
+2026-05-12 15:10:25 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.512955, val_loss: 0.051723
+2026-05-12 15:10:26 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.139285, val_loss: 0.056067
+2026-05-12 15:10:28 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.040200, val_loss: 0.006312
+2026-05-12 15:10:29 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.013812, val_loss: 0.003775
+2026-05-12 15:10:30 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.010659, val_loss: 0.002236
+2026-05-12 15:10:32 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.015669, val_loss: 0.001594
+2026-05-12 15:10:33 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.005491, val_loss: 0.003929
+2026-05-12 15:10:35 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.011147, val_loss: 0.012682
+2026-05-12 15:10:36 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.002681, val_loss: 0.000690
+2026-05-12 15:10:38 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.001913, val_loss: 0.002191
+2026-05-12 15:10:39 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.001501, val_loss: 0.002624
+2026-05-12 15:10:41 | src.models.trainer             | INFO     | Epoch  13/100 — train_loss: 0.001840, val_loss: 0.005132
+2026-05-12 15:10:42 | src.models.trainer             | INFO     | Epoch  14/100 — train_loss: 0.002250, val_loss: 0.008960
+2026-05-12 15:10:44 | src.models.trainer             | INFO     | Epoch  15/100 — train_loss: 0.006751, val_loss: 0.006541
+2026-05-12 15:10:46 | src.models.trainer             | INFO     | Epoch  16/100 — train_loss: 0.004498, val_loss: 0.000996
+2026-05-12 15:10:47 | src.models.trainer             | INFO     | Epoch  17/100 — train_loss: 0.001773, val_loss: 0.000941
+2026-05-12 15:10:49 | src.models.trainer             | INFO     | Epoch  18/100 — train_loss: 0.001383, val_loss: 0.000641
+2026-05-12 15:10:50 | src.models.trainer             | INFO     | Epoch  19/100 — train_loss: 0.001398, val_loss: 0.000630
+2026-05-12 15:10:52 | src.models.trainer             | INFO     | Epoch  20/100 — train_loss: 0.001325, val_loss: 0.000640
+2026-05-12 15:10:53 | src.models.trainer             | INFO     | Epoch  21/100 — train_loss: 0.001308, val_loss: 0.000656
+2026-05-12 15:10:55 | src.models.trainer             | INFO     | Epoch  22/100 — train_loss: 0.001280, val_loss: 0.000644
+2026-05-12 15:10:57 | src.models.trainer             | INFO     | Epoch  23/100 — train_loss: 0.001217, val_loss: 0.000643
+2026-05-12 15:10:58 | src.models.trainer             | INFO     | Epoch  24/100 — train_loss: 0.001214, val_loss: 0.000720
+2026-05-12 15:11:00 | src.models.trainer             | INFO     | Epoch  25/100 — train_loss: 0.001202, val_loss: 0.000853
+2026-05-12 15:11:02 | src.models.trainer             | INFO     | Epoch  26/100 — train_loss: 0.001160, val_loss: 0.001046
+2026-05-12 15:11:03 | src.models.trainer             | INFO     | Epoch  27/100 — train_loss: 0.001220, val_loss: 0.001478
+2026-05-12 15:11:05 | src.models.trainer             | INFO     | Epoch  28/100 — train_loss: 0.001234, val_loss: 0.001874
+2026-05-12 15:11:06 | src.models.trainer             | INFO     | Epoch  29/100 — train_loss: 0.001358, val_loss: 0.003171
+2026-05-12 15:11:06 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 15:11:06 | src.models.trainer             | INFO     | Stopping at epoch 29
+2026-05-12 15:11:06 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=19, val_loss=0.000630
+2026-05-12 15:11:06 | __main__                       | INFO     | Training complete — final train_loss=0.001358, final val_loss=0.003171
+2026-05-12 15:11:07 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.005369, 0.009302]
+2026-05-12 15:11:07 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 15:11:07 | src.evaluation.backtester      | INFO     | Backtest complete — return=2.51%, trades=16, sharpe=0.2599
+2026-05-12 15:11:07 | __main__                       | INFO     | Pipeline complete
+2026-05-12 16:41:36 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 16:41:36 | __main__                       | INFO     | ============================================================
+2026-05-12 16:41:36 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 16:41:36 | __main__                       | INFO     | ============================================================
+2026-05-12 16:41:36 | src.models.trainer             | INFO     | Random seed set to 42
+2026-05-12 16:41:36 | src.data.fetcher               | INFO     | Loading cached data from data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 16:41:36 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 16:41:36 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 16:41:36 | src.data.processor             | INFO     | Computed 16 indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12', 'atr', 'obv', 'bbands_upper', 'bbands_lower', 'bbands_pct', 'return_1d', 'return_5d', 'return_20d', 'volume_sma_ratio', 'day_of_week']
+2026-05-12 16:41:36 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 16:41:36 | src.data.processor             | INFO     | Dropped 20 NaN rows (0.9%)
+2026-05-12 16:41:36 | src.data.processor             | INFO     | Split — train: 1519 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 16:41:37 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 16:41:37 | src.data.processor             | INFO     | Processing complete — train=1519, val=326, test=326, features=17
+2026-05-12 16:41:37 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 16:41:37 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 16:41:37 | src.models.lstm                | INFO     | LSTMModel initialised — layers=2, hidden=128, params=207,745, mode=regression
+2026-05-12 16:41:37 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 16:41:39 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 16:41:39 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 16:41:40 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 1.547450, val_loss: 3.213979
+2026-05-12 16:41:42 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.553052, val_loss: 0.720039
+2026-05-12 16:41:43 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.179701, val_loss: 0.032199
+2026-05-12 16:41:45 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.087515, val_loss: 0.055713
+2026-05-12 16:41:46 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.032852, val_loss: 0.022433
+2026-05-12 16:41:48 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.032685, val_loss: 0.004244
+2026-05-12 16:41:50 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.017581, val_loss: 0.005281
+2026-05-12 16:41:51 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.006382, val_loss: 0.018093
+2026-05-12 16:41:53 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.014627, val_loss: 0.020329
+2026-05-12 16:41:54 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.004574, val_loss: 0.001048
+2026-05-12 16:41:56 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.002278, val_loss: 0.000659
+2026-05-12 16:41:58 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.002540, val_loss: 0.000747
+2026-05-12 16:42:00 | src.models.trainer             | INFO     | Epoch  13/100 — train_loss: 0.002137, val_loss: 0.001779
+2026-05-12 16:42:01 | src.models.trainer             | INFO     | Epoch  14/100 — train_loss: 0.003869, val_loss: 0.000718
+2026-05-12 16:42:03 | src.models.trainer             | INFO     | Epoch  15/100 — train_loss: 0.007013, val_loss: 0.003886
+2026-05-12 16:42:05 | src.models.trainer             | INFO     | Epoch  16/100 — train_loss: 0.003976, val_loss: 0.003837
+2026-05-12 16:42:06 | src.models.trainer             | INFO     | Epoch  17/100 — train_loss: 0.008397, val_loss: 0.007263
+2026-05-12 16:42:08 | src.models.trainer             | INFO     | Epoch  18/100 — train_loss: 0.001814, val_loss: 0.000828
+2026-05-12 16:42:10 | src.models.trainer             | INFO     | Epoch  19/100 — train_loss: 0.001477, val_loss: 0.000808
+2026-05-12 16:42:12 | src.models.trainer             | INFO     | Epoch  20/100 — train_loss: 0.001408, val_loss: 0.000915
+2026-05-12 16:42:14 | src.models.trainer             | INFO     | Epoch  21/100 — train_loss: 0.001468, val_loss: 0.001082
+2026-05-12 16:42:14 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 16:42:14 | src.models.trainer             | INFO     | Stopping at epoch 21
+2026-05-12 16:42:14 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=11, val_loss=0.000659
+2026-05-12 16:42:14 | __main__                       | INFO     | Training complete — final train_loss=0.001468, final val_loss=0.001082
+2026-05-12 16:42:14 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.025792, 0.018353]
+2026-05-12 16:42:14 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 16:42:14 | src.evaluation.backtester      | INFO     | Signals — LONG: 154 (57.9%), SHORT: 80 (30.1%), CASH: 32 (12.0%)
+2026-05-12 16:42:14 | src.evaluation.backtester      | INFO     | Backtest complete — return=-7.44%, trades=20, sharpe=-0.1350
+2026-05-12 16:42:14 | __main__                       | INFO     | Pipeline complete
+2026-05-12 16:44:14 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 16:44:14 | __main__                       | INFO     | ============================================================
+2026-05-12 16:44:14 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 16:44:14 | __main__                       | INFO     | ============================================================
+2026-05-12 16:44:14 | src.models.trainer             | INFO     | Random seed set to 42
+2026-05-12 16:44:14 | src.data.fetcher               | INFO     | Loading cached data from data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 16:44:14 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Computed 16 indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12', 'atr', 'obv', 'bbands_upper', 'bbands_lower', 'bbands_pct', 'return_1d', 'return_5d', 'return_20d', 'volume_sma_ratio', 'day_of_week']
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Dropped 20 NaN rows (0.9%)
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Split — train: 1519 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 16:44:14 | src.data.processor             | INFO     | Processing complete — train=1519, val=326, test=326, features=17
+2026-05-12 16:44:14 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 16:44:14 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 16:44:14 | src.models.lstm                | INFO     | LSTMModel initialised — layers=2, hidden=128, params=207,745, mode=regression
+2026-05-12 16:44:14 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 16:44:16 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 16:44:16 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 16:44:17 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 2.126055, val_loss: 1.155952
+2026-05-12 16:44:19 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.552290, val_loss: 3.521347
+2026-05-12 16:44:20 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.244879, val_loss: 0.030506
+2026-05-12 16:44:22 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.069685, val_loss: 0.052464
+2026-05-12 16:44:23 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.020177, val_loss: 0.025760
+2026-05-12 16:44:25 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.019060, val_loss: 0.021159
+2026-05-12 16:44:27 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.010161, val_loss: 0.080752
+2026-05-12 16:44:28 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.034627, val_loss: 0.036016
+2026-05-12 16:44:30 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.008727, val_loss: 0.000750
+2026-05-12 16:44:31 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.002790, val_loss: 0.001819
+2026-05-12 16:44:33 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.002995, val_loss: 0.002580
+2026-05-12 16:44:35 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.002703, val_loss: 0.002788
+2026-05-12 16:44:36 | src.models.trainer             | INFO     | Epoch  13/100 — train_loss: 0.002896, val_loss: 0.001349
+2026-05-12 16:44:38 | src.models.trainer             | INFO     | Epoch  14/100 — train_loss: 0.004837, val_loss: 0.000959
+2026-05-12 16:44:40 | src.models.trainer             | INFO     | Epoch  15/100 — train_loss: 0.012644, val_loss: 0.014344
+2026-05-12 16:44:42 | src.models.trainer             | INFO     | Epoch  16/100 — train_loss: 0.017184, val_loss: 0.039294
+2026-05-12 16:44:44 | src.models.trainer             | INFO     | Epoch  17/100 — train_loss: 0.002611, val_loss: 0.013670
+2026-05-12 16:44:46 | src.models.trainer             | INFO     | Epoch  18/100 — train_loss: 0.010813, val_loss: 0.016070
+2026-05-12 16:44:48 | src.models.trainer             | INFO     | Epoch  19/100 — train_loss: 0.001856, val_loss: 0.003672
+2026-05-12 16:44:48 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 16:44:48 | src.models.trainer             | INFO     | Stopping at epoch 19
+2026-05-12 16:44:48 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=9, val_loss=0.000750
+2026-05-12 16:44:48 | __main__                       | INFO     | Training complete — final train_loss=0.001856, final val_loss=0.003672
+2026-05-12 16:44:48 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.065247, 0.044666]
+2026-05-12 16:44:48 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 16:44:48 | src.evaluation.backtester      | INFO     | Signals — LONG: 50 (18.8%), SHORT: 184 (69.2%), CASH: 32 (12.0%)
+2026-05-12 16:44:48 | src.evaluation.backtester      | INFO     | Backtest complete — return=4.33%, trades=13, sharpe=0.3397
+2026-05-12 16:44:48 | __main__                       | INFO     | Pipeline complete
+2026-05-12 16:49:03 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 16:49:03 | __main__                       | INFO     | ============================================================
+2026-05-12 16:49:03 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 16:49:03 | __main__                       | INFO     | ============================================================
+2026-05-12 16:49:03 | src.models.trainer             | INFO     | Random seed set to 123
+2026-05-12 16:49:03 | src.data.fetcher               | INFO     | Loading cached data from data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 16:49:03 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Computed 16 indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12', 'atr', 'obv', 'bbands_upper', 'bbands_lower', 'bbands_pct', 'return_1d', 'return_5d', 'return_20d', 'volume_sma_ratio', 'day_of_week']
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Dropped 20 NaN rows (0.9%)
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Split — train: 1519 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 16:49:03 | src.data.processor             | INFO     | Processing complete — train=1519, val=326, test=326, features=17
+2026-05-12 16:49:03 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 16:49:03 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 16:49:03 | src.models.lstm                | INFO     | LSTMModel initialised — layers=3, hidden=256, params=1,335,041, mode=regression
+2026-05-12 16:49:03 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 16:49:06 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 16:49:06 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 16:49:20 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 3.359422, val_loss: 0.071503
+2026-05-12 16:49:34 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.124487, val_loss: 0.001730
+2026-05-12 16:49:44 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.084361, val_loss: 0.005085
+2026-05-12 16:49:53 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.031765, val_loss: 0.002182
+2026-05-12 16:50:02 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.025806, val_loss: 0.011948
+2026-05-12 16:50:11 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.010698, val_loss: 0.015301
+2026-05-12 16:50:20 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.008295, val_loss: 0.004550
+2026-05-12 16:50:30 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.006930, val_loss: 0.039522
+2026-05-12 16:50:40 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.004287, val_loss: 0.044116
+2026-05-12 16:50:49 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.018545, val_loss: 0.003669
+2026-05-12 16:50:57 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.029071, val_loss: 0.001818
+2026-05-12 16:51:05 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.009281, val_loss: 0.006144
+2026-05-12 16:51:05 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 16:51:05 | src.models.trainer             | INFO     | Stopping at epoch 12
+2026-05-12 16:51:05 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=2, val_loss=0.001730
+2026-05-12 16:51:05 | __main__                       | INFO     | Training complete — final train_loss=0.009281, final val_loss=0.006144
+2026-05-12 16:51:06 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.067798, 0.022259]
+2026-05-12 16:51:06 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 16:51:06 | src.evaluation.backtester      | INFO     | Signals — LONG: 25 (9.4%), SHORT: 131 (49.2%), CASH: 110 (41.4%)
+2026-05-12 16:51:06 | src.evaluation.backtester      | INFO     | Backtest complete — return=21.38%, trades=23, sharpe=1.0176
+2026-05-12 16:51:06 | __main__                       | INFO     | Pipeline complete
+2026-05-12 16:54:06 | src.config                     | INFO     | Logging initialised — level=INFO, dir=logs
+2026-05-12 16:54:06 | __main__                       | INFO     | ============================================================
+2026-05-12 16:54:06 | __main__                       | INFO     |   TRADING SYSTEM PIPELINE — START
+2026-05-12 16:54:06 | __main__                       | INFO     | ============================================================
+2026-05-12 16:54:06 | src.models.trainer             | INFO     | Random seed set to 123
+2026-05-12 16:54:06 | src.data.fetcher               | INFO     | Loading cached data from data\cache\BTC_USD_2020-01-01_2025-12-31.csv
+2026-05-12 16:54:06 | src.data.fetcher               | INFO     | Data validated: 2191 rows, 2020-01-01 to 2025-12-30
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Starting data processing pipeline
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Computed 16 indicators: ['rsi', 'macd', 'macd_signal', 'macd_hist', 'sma_20', 'ema_12', 'atr', 'obv', 'bbands_upper', 'bbands_lower', 'bbands_pct', 'return_1d', 'return_5d', 'return_20d', 'volume_sma_ratio', 'day_of_week']
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Target variable: log_return
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Dropped 20 NaN rows (0.9%)
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Split — train: 1519 (70%), val: 326 (15%), test: 326 (15%)
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Normalisation applied: standard (fit on train)
+2026-05-12 16:54:06 | src.data.processor             | INFO     | Processing complete — train=1519, val=326, test=326, features=17
+2026-05-12 16:54:06 | __main__                       | INFO     | Output mode: regression (target=log_return)
+2026-05-12 16:54:06 | src.data.dataset               | INFO     | DataLoaders created — train=22 batches, val=5 batches, test=5 batches
+2026-05-12 16:54:06 | src.models.lstm                | INFO     | LSTMModel initialised — layers=3, hidden=256, params=1,335,041, mode=regression
+2026-05-12 16:54:06 | __main__                       | INFO     | Built model: LSTM
+2026-05-12 16:54:07 | src.models.trainer             | INFO     | Trainer initialised — device=cpu, loss=MSELoss, lr=1.0e-03
+2026-05-12 16:54:07 | __main__                       | INFO     | Starting training — 100 epochs max
+2026-05-12 16:54:14 | src.models.trainer             | INFO     | Epoch   1/100 — train_loss: 3.359422, val_loss: 0.071503
+2026-05-12 16:54:20 | src.models.trainer             | INFO     | Epoch   2/100 — train_loss: 0.124487, val_loss: 0.001730
+2026-05-12 16:54:27 | src.models.trainer             | INFO     | Epoch   3/100 — train_loss: 0.084361, val_loss: 0.005085
+2026-05-12 16:54:34 | src.models.trainer             | INFO     | Epoch   4/100 — train_loss: 0.031765, val_loss: 0.002182
+2026-05-12 16:54:42 | src.models.trainer             | INFO     | Epoch   5/100 — train_loss: 0.025806, val_loss: 0.011948
+2026-05-12 16:54:49 | src.models.trainer             | INFO     | Epoch   6/100 — train_loss: 0.010698, val_loss: 0.015301
+2026-05-12 16:54:57 | src.models.trainer             | INFO     | Epoch   7/100 — train_loss: 0.008295, val_loss: 0.004550
+2026-05-12 16:55:04 | src.models.trainer             | INFO     | Epoch   8/100 — train_loss: 0.006930, val_loss: 0.039522
+2026-05-12 16:55:11 | src.models.trainer             | INFO     | Epoch   9/100 — train_loss: 0.004287, val_loss: 0.044116
+2026-05-12 16:55:19 | src.models.trainer             | INFO     | Epoch  10/100 — train_loss: 0.018545, val_loss: 0.003669
+2026-05-12 16:55:27 | src.models.trainer             | INFO     | Epoch  11/100 — train_loss: 0.029071, val_loss: 0.001818
+2026-05-12 16:55:34 | src.models.trainer             | INFO     | Epoch  12/100 — train_loss: 0.009281, val_loss: 0.006144
+2026-05-12 16:55:34 | src.models.trainer             | INFO     | Early stopping triggered — no improvement for 10 epochs
+2026-05-12 16:55:34 | src.models.trainer             | INFO     | Stopping at epoch 12
+2026-05-12 16:55:34 | src.models.trainer             | INFO     | Loaded best checkpoint — epoch=2, val_loss=0.001730
+2026-05-12 16:55:34 | __main__                       | INFO     | Training complete — final train_loss=0.009281, final val_loss=0.006144
+2026-05-12 16:55:35 | __main__                       | INFO     | Predictions generated — 266 samples, pred range: [-0.067798, 0.022259]
+2026-05-12 16:55:35 | src.evaluation.backtester      | INFO     | Running backtest on 266 data points
+2026-05-12 16:55:35 | src.evaluation.backtester      | INFO     | Signals — LONG: 25 (9.4%), SHORT: 131 (49.2%), CASH: 110 (41.4%)
+2026-05-12 16:55:35 | src.evaluation.backtester      | INFO     | Backtest complete — return=21.38%, trades=23, sharpe=1.0176
+2026-05-12 16:55:35 | __main__                       | INFO     | Pipeline complete
