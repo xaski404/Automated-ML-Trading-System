@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Dane i Modele (Wymóg rygoru danych)
+data/cache/
+checkpoints/
+logs/
